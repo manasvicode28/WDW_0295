@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Experiment-5</title>
+        <header>
+         <u><h1 align="center">Student Registration Form</h1></u>
+        </header>
+    </head>
+    <body>
+        <form>
+        <p>
+            <label for="Username">Full Name:</label>
+                <input type="Fullname" name="fullname" placeholder="Enter you full name" required>
+        </p>
+        <p>
+            <label for="Email">Email:  </label>
+            <input type="text" name="email" placeholder="Enter valid Email address" required>
+        </p>
+        <p>
+            <label for="Password">Password: </label>
+            <input type="text" name="password" placeholder="Enter password" minlength="8" pattern="[0-9]{10}" required>
+        </p>
+        <p>
+            <label for="Gender">Gender: </label>
+            <input type="radio" id="male" name="Gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="Gender" value="female">
+            <label for="female">Female</label>
+        </p>
+        <p>
+            <label for="Course">Course:</label>
+            <select id="Select-Course" placeholder="Select-Course">
+                <option>B-Tech</option>
+                <option>BCA</option>
+                <option>MCA</option>
+                <option>M-Tech</option>
+            </select>
+        </p>
+        <p>
+            <label for="Contact">Contact No: </label>
+            <input type="tel" name="contact" placeholder="Enter mobile number" required>
+        </p>
+        <p>
+            <label for="Address">Address:</label><br>
+            <textarea id="address" name="address" placeholder="Enter your address"  rows="4" column="50" required></textarea>
+        </p>
+        <p>
+        <button id="Register">Register</button>
+        <button id="clear">Clear</button>
+        </p>
+
+        <hr>
+        <p align="center">&copy; 2026 Student Registration Portal</p>
+        </form>
+    </body>
+</html>
