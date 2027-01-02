@@ -11,11 +11,11 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    min-height: 100 vh;
 }
 
 .container {
-    width: 440px;
+    width: 440 px;
     background-color: #ffffff;
     padding: 25px;
     border-top: 5px solid #934c2d;
