@@ -9,19 +9,19 @@ h2 {
   text-align: center;
 }
 
-/* Flex container: row layout, centered horizontally and vertically */
+
 .container {
   display: flex;
-  flex-direction: row;        /* try: column, row-reverse */
-  justify-content: center;    /* main axis; try: space-between, space-around */
-  align-items: center;        /* cross axis; try: flex-start, flex-end */
+  flex-direction: row;       
+  justify-content: center;    
+  align-items: center;        
   flex-wrap: wrap;
   gap: 15px;
   min-height: 200px;
 }
 
 .card {
-  display: flex;              /* card itself is a column flex container */
+  display: flex;              
   flex-direction: column;
   align-items: center;
   width: 180px;
